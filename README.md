@@ -1,2 +1,4 @@
-# n8n-workflow-templates
-Production-ready N8N workflows for business process automation and AI integration
+🚀 Python Business Intelligence & Automation
+
+Data-driven solutions for business controlling, financial analysis, and process automation
+
